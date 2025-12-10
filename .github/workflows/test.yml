@@ -9,7 +9,7 @@ on:
 jobs:
   debug:
     name: Debug
-    runs-on: ubuntu-latest
+    runs-on: arc-runner-imprint
     steps:
       - name: Print environment variables
         run: env
@@ -49,7 +49,7 @@ jobs:
 
   build:
     name: Build
-    runs-on: ubuntu-latest
+    runs-on: arc-runner-imprint
     steps:
       - name: Checkout
         uses: actions/checkout@v3
@@ -81,7 +81,7 @@ jobs:
 
   test:
     name: Test
-    runs-on: ubuntu-latest
+    runs-on: arc-runner-imprint
     steps:
       - name: Checkout
         uses: actions/checkout@v3
