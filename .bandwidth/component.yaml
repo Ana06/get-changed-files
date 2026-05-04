@@ -1,0 +1,19 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  schemaVersion: v1.0.0
+  name: gha-get-changed-files
+  description: Forked from https://github.com/Ana06/get-changed-files
+  annotations:
+    github.com/project-slug: Bandwidth/gha-get-changed-files
+  organization: BW
+  costCenter: undefined
+  platformType: N/A
+  buildPlatform: undefined
+spec:
+  type: GitHub Action
+  owner: github/band-systems-infrastructure
+  lifecycle: Prototype
+  dependsOn:
+    - resource:platform/undefined
+    - resource:cost-center/undefined
