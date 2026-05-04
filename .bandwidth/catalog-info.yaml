@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Location
+metadata:
+  schemaVersion: v1.0.0
+  name: gha-get-changed-files-location
+  description: Links to additional entities in the gha-get-changed-files repository.
+  annotations:
+    github.com/project-slug: Bandwidth/gha-get-changed-files
+spec:
+  targets:
+    - ./component.yaml
